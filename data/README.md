@@ -29,10 +29,10 @@ Pilih dataset Indonesia yang legal digunakan, dapat didokumentasikan sumbernya, 
 
 ## Cara Memperoleh Data
 
-1. Buka URL sumber di atas.
-2. Unduh file ke folder `data/raw/` tanpa mengubah data mentah.
-3. Catat nama file dan checksum bila tersedia.
-4. Ubah variabel `DATA_PATH` pada `notebooks/01_data_profiling.ipynb` agar menunjuk ke file tersebut.
+1. Buka halaman dataset pada URL sumber di atas (`https://huggingface.co/datasets/iqballx/indonesian_news_datasets/tree/main`).
+2. Unduh file `data.csv` (~737.9 MB) dan simpan ke folder `data/raw/data.csv` tanpa mengubah data mentah.
+3. *(Opsional)* Verifikasi checksum SHA-256 (`shasum -a 256 data/raw/data.csv`) agar cocok dengan `cdde95f6de7c2f6a2af5d52df532f934f5ddb7381a59b3d1f99e7a475deadcbb`.
+4. Variabel `DATA_PATH` pada `notebooks/01_data_profiling.ipynb` dan `notebooks/02_data_cleaning.ipynb` sudah diarahkan ke `data/raw/data.csv`.
 
 ## Aturan Penyimpanan
 
